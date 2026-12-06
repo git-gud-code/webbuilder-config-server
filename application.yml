@@ -1,1 +1,26 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
 
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+    enabled: true
+    register-wiht-eureka: true
+    fetch-registry: true
+  instance:
+    prefer-ip-address: true
+    hostname: localhost
+
+jwt.secretKey: jfp[2083u44j0-[aUdf0up023uroh238u41oh0dsufa-0ufjp23872034802
+
+app:
+  frontend:
+    url: http://localhost:8080/frontend
