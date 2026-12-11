@@ -14,3 +14,5 @@ stripe:
     secret: sk_test_51ULG4O2L1WCYayk2qD8jvWia8Onhn6UoavxdAEj5czgTURJWdE4Y7ldUjNa1t89fKJdP0sQqhIGMmuAXLfHVfV0B00JClufqnG
   webhook:
     secret: whsec_6371cf7ba8df3163829869fed5d2b4c0df21774e7e9dffb354fb8e62f4848c80
+
+client.url: http://localhost:8080
