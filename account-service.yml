@@ -15,4 +15,4 @@ stripe:
   webhook:
     secret: whsec_6371cf7ba8df3163829869fed5d2b4c0df21774e7e9dffb354fb8e62f4848c80
 
-client.url: http://localhost:8080
+app.frontend.url: http://localhost:8080
